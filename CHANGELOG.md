@@ -6,4 +6,5 @@ All notable changes to the LLazyEmail documentation site will be recorded here.
 
 ## Unreleased
 
+- Add a Pipeline and gallery page under template packages and mark the Modules Index as describing legacy modules, linking the live template gallery.
 - Foundation alignment with sibling Docusaurus repos (baseline files, theme tokens, SEO, homepage patterns).

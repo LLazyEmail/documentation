@@ -62,3 +62,4 @@ Pages:
 - [render-template](./render-template.md)
 - [template-runtime-display](./template-runtime-display.md)
 - [generate-template](./generate-template.md)
+- [Pipeline and gallery](./pipeline.md): how these packages feed the live template gallery.

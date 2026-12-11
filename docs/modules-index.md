@@ -5,6 +5,10 @@ description: Index of LLazyEmail modules and related documentation entry points.
 sidebar_label: Modules Index
 ---
 
+:::note Current template pipeline
+The list below describes the older markdown-to-email modules and is kept as history (several of the packages named in it are legacy). The current packages are described in [Template pipeline and the live gallery](/docs/generator/template-packages/pipeline) and [Template packages overview](/docs/generator/template-packages): `render-template`, `template-runtime-display`, `generate-template`, and the live [gallery](https://llazyemail.github.io/free-email-templates-to-try/).
+:::
+
 ## Main project
 
 **Name** : Markdown-to-email
