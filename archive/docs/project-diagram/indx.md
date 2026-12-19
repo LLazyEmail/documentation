@@ -1,7 +1,16 @@
 <!-- Archived full copy of docs/Project Diagram/indx.md (#342 PR 12). -->
 
-:::caution Legacy duplicate filename
-This file (`indx.md`) is a historical duplicate spelling of [`index.md`](./index.md). Both are kept; prefer `index.md` for new links.
+:::caution Legacy duplicate filename — archived full copy
+This file (`archive/docs/project-diagram/indx.md`) is the **archived full copy** of the legacy
+"Repositories Index" page. `indx.md` is a historical misspelling of `index.md`.
+
+- It was moved here from `docs/Project Diagram/indx.md` by #354 (issue #342, reorg PR 12). Only its path changed; the historical body below is kept verbatim.
+- The filename `indx.md` is kept on purpose so existing references and git history stay valid. Nothing here was deleted or renamed.
+- The live site keeps a short legacy stub at [`docs/project-diagram/indx.md`](../../../docs/project-diagram/indx.md), which points back to this file.
+- The maintained page is [`docs/project-diagram/index.md`](../../../docs/project-diagram/index.md). Prefer it for new links.
+- There is no `index.md` in this archive folder. See the folder overview in [`README.md`](./README.md).
+
+Earlier note (kept for history): this file was described as "a historical duplicate spelling of `index.md` (`./index.md`). Both are kept". That relative link pointed to a sibling `index.md` that does not exist in the archive, so it has been replaced by the links above.
 :::
 
 ---
