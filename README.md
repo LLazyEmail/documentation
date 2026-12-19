@@ -42,6 +42,15 @@ $ npm run build
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.
 
+Build warnings to watch for: `npm run build` prints `Docusaurus found broken anchors!` when an in-page link (`#...`) points to an id that does not exist. Two things commonly cause this here:
+
+- **H1 headings get no anchor id.** Docusaurus only adds ids to `h2`–`h6`, so a table-of-contents link to a `# Heading` section is reported as broken. Use `##` for section headings that are linked from a table of contents.
+- **The table-of-contents anchor does not match the generated id.** Heading ids are lowercased, and punctuation such as `.`, `'`, `@`, and quotes is dropped. Issue numbers written as links (`[#970](...)`) are not part of the id. Point the table-of-contents link at the id shown in the built HTML instead.
+
+Custom heading ids (`{#custom-id}`) are not an option in this repo: `.md` files are parsed as MDX, and `{#...}` fails the build with an MDX parse error. Raw HTML anchors such as `<a id="...">` do render, but the broken-anchor check does not count them.
+
+As of this note, the table-of-contents anchors on the improvements, error-handling, project-diagram packages, React tasks, and DevOps tasks pages build without broken-anchor warnings.
+
 ### Deployment
 
 Using SSH:

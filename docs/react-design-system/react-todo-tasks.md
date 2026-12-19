@@ -18,7 +18,7 @@ sidebar_label: React tasks
 
 - [Task 6: Test table components and freeze development](#task-6-test-table-components-and-freeze-development)
 
-- [Task 7: Basic React components working without a lotof efforts](#task-7-basic-react-components-working-without-a-lotof-efforts)
+- [Task 7: Basic React components working without a lotof efforts](#task-7-basic-react-components-working-without-a-lot-of-efforts)
 
 - [Table](#table)
 
@@ -31,7 +31,7 @@ sidebar_label: React tasks
 - [Task 9: Try to make "full-template" work #385](#task-9-try-to-make-full-template-work-385)
 
 ---
-# Task 2: Explore mdx stuff deeper
+## Task 2: Explore mdx stuff deeper
 
 | Name | About | Title | Labels | Assignees |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | 
@@ -67,7 +67,7 @@ A clear and concise description of any alternative solutions or features you've 
 
 
 ---
-# Task 3: Design system
+## Task 3: Design system
 
 | Name | About | Title | Labels | Assignees |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | 
@@ -104,7 +104,7 @@ A clear and concise description of any alternative solutions or features you've 
 
 
 ---
-# Task 4: Storybook
+## Task 4: Storybook
 
 | Name | About | Title | Labels | Assignees |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | 
@@ -148,7 +148,7 @@ A clear and concise description of any alternative solutions or features you've 
 
 
 ---
-# Task 5: Display on preview
+## Task 5: Display on preview
 
 | Name | About | Title | Labels | Assignees |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | 
@@ -190,7 +190,7 @@ A clear and concise description of any alternative solutions or features you've 
 
 
 ---
-# Task 6: Test table components and freeze development
+## Task 6: Test table components and freeze development
 
 | Name | About | Title | Labels | Assignees |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | 
@@ -228,7 +228,7 @@ A clear and concise description of any alternative solutions or features you've 
 
 
 ---
-# Task 7: Basic React components working without a lot of efforts 
+## Task 7: Basic React components working without a lot of efforts 
 
 | Name | About | Title | Labels | Assignees |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | 
@@ -236,11 +236,11 @@ A clear and concise description of any alternative solutions or features you've 
 
 ## Reason or Problem
 
-**Table**
+### Table
 
-**Misc**
+### Misc
 
-**Simple templates without complex styles in head**
+### Simple templates without complex styles in head
 
 
 ## Proposal or Solution
@@ -273,7 +273,7 @@ A clear and concise description of any alternative solutions or features you've 
 
 
 ---
-# Task 8: Remark research for Markdown to Html generator [#754](https://github.com/LLazyEmail/markdown-to-email/issues/754)
+## Task 8: Remark research for Markdown to Html generator [#754](https://github.com/LLazyEmail/markdown-to-email/issues/754)
 
 | Name | About | Title | Labels | Assignees |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | 
@@ -330,7 +330,7 @@ A clear and concise description of any alternative solutions or features you've 
 
 
 ---
-# Task 9: Try to make "full-template" work [#385](https://github.com/LLazyEmail/markdown-to-email/issues/385)
+## Task 9: Try to make "full-template" work [#385](https://github.com/LLazyEmail/markdown-to-email/issues/385)
 
 | Name | About | Title | Labels | Assignees |
 | :-----------: | :-----------: | :-----------: | :-----------: | :-----------: | 

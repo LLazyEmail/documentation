@@ -49,18 +49,18 @@ Module description:
 https://github.com/LLazyEmail/markdown-to-email/tree/main/src
 
 
-# Packages inside MTE/domain folder
+## Packages inside MTE/domain folder
 
 - [Deliver](#deliver)
 - [error-handle](#error-handle)
 - [helper-methods](#helper-methods)
 - [regular-expressions](#regular-expressions)
 - [replace-markdown](#replace-markdown)
-- [replace-wrapper3.0](#replace-wrapper3.0)
+- [replace-wrapper3.0](#replace-wrapper30)
 - [state](#state)
 - [write](#write)
-- [objectBuilder.js](#objectBuilder.js)
-- [parse.js](#parse.js)
+- [objectBuilder.js](#objectbuilderjs)
+- [parse.js](#parsejs)
 
 ---
 
@@ -135,7 +135,7 @@ _objectBuilder_ creating an object from different constants for a better access 
 
 
 - [callbacks](#callbacks)
-- [callbacksReact](#callbacksReact)
+- [callbacksReact](#callbacksreact)
 - [constants](#constants)
 - [domain](#domain)
 - [helper](#helper)

@@ -15,13 +15,13 @@ slug: /tasks
 
 - [Task 4: Install a PHP script and try to send just one campaign](#task-4-install-a-php-script-and-try-to-send-just-one-campaign)
 
-- [Task 5: Configure an ssl and email that we'll use from that domain for sending emails, like newsletters@domain.name](#task-5-configure-an-ssl-and-email-that-we'll-use-from-that-domain-for-sending-emails-like-newsletters@domain.name)
+- [Task 5: Configure an ssl and email that we'll use from that domain for sending emails, like newsletters@domain.name](#task-5-configure-an-ssl-and-email-that-well-use-from-that-domain-for-sending-emails-like-newslettersdomainname)
 
-- [Task 6: Create amazon ses account for email llazyemail@gmail.com](#task-6-create-amazon-ses-account-for-email-llazyemail@gmail.com)
+- [Task 6: Create amazon ses account for email llazyemail@gmail.com](#task-6-create-amazon-ses-account-for-email-llazyemailgmailcom)
 
-- [Task 7: He needs to think about how our code can be improved with DevOps practices. I'm sure for such simple code as we have - it will be done easily](#task-7-he-needs-to-think-about-how-our-code-can-be-improved-with-devops-practices-i'm-sure-for-such-simple-code-as-we-have-it-will-be-done-easily)
+- [Task 7: He needs to think about how our code can be improved with DevOps practices. I'm sure for such simple code as we have - it will be done easily](#task-7-he-needs-to-think-about-how-our-code-can-be-improved-with-devops-practices-im-sure-for-such-simple-code-as-we-have---it-will-be-done-easily)
 
-- [Task 8: Configure GithubActions for all repos in LLazyEmail implement DevOps best practices Ivan](#task-8-configure-githubactions-for-all-repos-in-llazyemail-implement-devqops-best-practices-ivan)
+- [Task 8: Configure GithubActions for all repos in LLazyEmail implement DevOps best practices Ivan](#task-8-configure-githubactions-for-all-repos-in-llazyemail-implement-devops-best-practices-ivan)
 
 - [Task 9: Fix workflow github](#task-9-fix-workflow-github)
 

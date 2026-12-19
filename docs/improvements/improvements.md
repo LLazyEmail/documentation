@@ -7,7 +7,7 @@ sidebar_label: improvements
 
 # Table of Contents
 
-- [Husky and eslint as actions #933](#husky-and-eslint-as-actions-933)
+- [Husky and eslint as actions #933](#husky-and-eslint-as-actions)
 
 - [Task 1: Apply husky git hook to specific branch only #186](#task-1-apply-husky-git-hook-to-specific-branch-only-186)
 
@@ -35,20 +35,20 @@ sidebar_label: improvements
 
 - [Task 15](#task-15)
 
-- [Task 16: If I comment any of those cases i wouldnt get any warning or something in our #1433](#task-16-if-i-comment-any-of-those-cases-i-wouldnt-get-any-warning-or-something-in-our-1433)
+- [Task 16: If I comment any of those cases i wouldnt get any warning or something in our #1433](#task-16-if-i-comment-any-of-those-cases-i-wouldnt-get-any-warning-or-something-in-our)
 
 - [Task 17: DDD #1003](#task-17-ddd-1003)
 
 - [Task 18: Replace md](#task-18-replace-md)
 
-- [Task 19: Index](#task-19-index)
+- [Task 19: Index](#task-19-callbacks-factory-index)
 
-- [Task 20: Simple tasks for main branch #403](#task-20-simple-tasks-for-main-branch-403)
+- [Task 20: Simple tasks for main branch #403](#task-20-simple-tasks-for-main-branch)
 
-- [Task 21: Подумать о простых компонентах, которые делаются в typography и их связи с markdown-regex #67](#task-21-подумать-о-простых-компонентах-которые-делаются-в-typography-и-их-связи-с-markdown-regex-67)
+- [Task 21: Подумать о простых компонентах, которые делаются в typography и их связи с markdown-regex #67](#task-21-подумать-о-простых-компонентах-которые-делаются-в-typography-и-их-связи-с-markdown-regex)
 
 
-# Husky and eslint as actions
+## Husky and eslint as actions
 Task [#933](https://github.com/LLazyEmail/markdown-to-email/issues/933)
 
 ## Task 1: Apply husky git hook to specific branch only #186
