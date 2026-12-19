@@ -34,7 +34,7 @@ sidebar_label: Error Handling
 
 - [Task 6: More error handling #930](#task-6-more-error-handling-930)
 
-# Task 1: Find a way to handle errors carefully [Important] [#970](https://github.com/LLazyEmail/markdown-to-email/issues/970)
+## Task 1: Find a way to handle errors carefully [Important] [#970](https://github.com/LLazyEmail/markdown-to-email/issues/970)
 
 | Name     | About    | Title    | Labels    | Assignees  |
 |:--------:|:--------:|:--------:|:---------:|:----------:|
@@ -202,7 +202,7 @@ Sentry я пользовался на api для groceristar и был очен�
 Возможно сейчас эта опция выглядит не на часi, але ...
 Например в тот момент, когда мы 
 
-# Try to use Testim Priority [Low]
+## Try to use Testim Priority [Low]
 
 Тестим был спонсорром у хакернуна, поэтому о них знаю. в месяц бесплатно можно запускать тысячу "runs". 
 Я думаю что можно было бы сделать так, чтобы мы например запускали их продукт например раз в неделю или еще реже и 
@@ -218,7 +218,7 @@ Link: https://www.testim.io/pricing/
 - https://homoly.me/posts/organizing-tests-with-jest-projects
 - https://jestjs.io/docs/configuration#projects-arraystring--projectconfig
 
-# Task 5: Best practices for error handling #63
+## Task 5: Best practices for error handling #63
 
 | Name     | About    | Title    | Labels    | Assignees  |
 |:--------:|:--------:|:--------:|:---------:|:----------:|
@@ -275,7 +275,7 @@ A clear and concise description of any alternative solutions or features you've 
 Мы прийдем к тому, что наши компоненты будут собраться вместе в файлах display/display-* и там мы наверное будем передавать данные и вызывать функции.
 я бы скорее назвал эту функцию как то, аля checking for errors, а кспортировал бы только компонент.
 
-# Pictures
+## Pictures
 
 1. Generator is calling methods and saving files 
 
