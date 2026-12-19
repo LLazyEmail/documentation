@@ -3,5 +3,7 @@
   "extends": "@docusaurus/tsconfig",
   "compilerOptions": {
     "baseUrl": "."
-  }
+  },
+  // Archived reference samples (not part of the site build) are not type-checked.
+  "exclude": ["node_modules", "build", "archive"]
 }
