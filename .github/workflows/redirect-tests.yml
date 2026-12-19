@@ -1,0 +1,18 @@
+name: Redirect map tests
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  redirect-tests:
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-npm-check.yml@v2
+    with:
+      node-version: '22'
+      run-command: npm run build && npm run test:redirects:build
+      job-name: redirect map tests

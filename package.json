@@ -14,7 +14,9 @@
     "write-heading-ids": "docusaurus write-heading-ids",
     "typecheck": "tsc",
     "ci:typecheck": "tsc --noEmit",
-    "docs:lint": "echo \"markdownlint workflow will come from documentation-actions\""
+    "docs:lint": "echo \"markdownlint workflow will come from documentation-actions\"",
+    "test": "node --test \"tests/**/*.test.cjs\"",
+    "test:redirects:build": "REDIRECT_TESTS_REQUIRE_BUILD=1 node --test \"tests/**/*.test.cjs\""
   },
   "dependencies": {
     "@docusaurus/core": "3.10.2",
